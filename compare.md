@@ -1,15 +1,6 @@
-# Real people vs toys
-
-        | Real person | toy
----------------------------------
-Realism | Authenticity | Unreal
-Comfort level | May be higher | May be lower
-STDs | Easily contagious | Not easily contagious
-Easy to obtain| difficulty
-
 # 真人 vs 玩具
 
-        | 真人    | 玩具
+x       | 真人    | 玩具
 --------|---------|--------------
 逼真程度 | 真實 | 不真實
 舒服程度 | 可能較高 | 可能較低
